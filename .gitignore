@@ -1,0 +1,48 @@
+# ============================================================
+#  voice_audio_viz — .gitignore
+# ============================================================
+
+# --- Processing IDE autosave / temp ---
+*.autosave
+*.bak
+*.tmp
+
+# --- Output del render offline (frame PNG/JPG/TIF) ---
+frames/
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tga
+
+# --- File audio: pesanti e potenzialmente coperti da copyright ---
+# Chi clona il repo mette il proprio file in data/ (vedi README).
+data/*.mp3
+data/*.wav
+data/*.aiff
+data/*.aif
+data/*.ogg
+data/*.flac
+
+# --- Cartelle di backup locali ---
+*Copy*/
+*Backup*/
+*backup*/
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE generici ---
+.idea/
+.vscode/
+*.iml
+
+# --- Java / Processing build ---
+*.class
+out/
+build/
+
+# --- Quando aggiungerai un .gitkeep per data/, ricordati di includerlo ---
+!data/.gitkeep
